@@ -1,0 +1,8 @@
+{
+  "name": "spice-route-restaurant",
+  "version": "1.0.0",
+  "description": "Beginner-friendly full-stack restaurant ordering website",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=18" }
+}
